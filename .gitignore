@@ -1,0 +1,15 @@
+# Hasil compile Java
+*.class
+
+# Log files
+*.log
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# macOS
+.DS_Store
